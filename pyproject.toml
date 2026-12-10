@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskcli"
+version = "0.1.0"
+description = "A lightweight command-line task manager built with Python and argparse."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+taskcli = "taskcli.cli:entry_point"
+
+[tool.setuptools.packages.find]
+include = ["taskcli*"]
